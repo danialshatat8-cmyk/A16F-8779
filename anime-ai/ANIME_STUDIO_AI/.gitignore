@@ -1,0 +1,7 @@
+.buildozer/
+bin/*
+!bin/ffmpeg
+!bin/ffprobe
+__pycache__/
+*.py[cod]
+production/
